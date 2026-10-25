@@ -9,6 +9,20 @@ This repository is the current MergeOS MVP: Go backend, Vue SSR frontend, projec
 
 `scan/` is the public MergeOS Scan explorer for `scan.mergeos.shop`. It reads the public ledger API and presents MRG token mints, escrow movements, task reserves, payouts, addresses, transaction hashes, and hash-chain proof in a BscScan-style interface.
 
+## Présentation en français
+
+MergeOS est présenté comme un système de maintenance logicielle et de bounties assisté par IA. Le MVP décrit le financement de projets, la création de tâches, l’import d’issues GitHub, les preuves de contribution, les notifications et une revue administrative.
+
+### À quoi ça sert, et pourquoi ?
+
+Il vise à organiser des tâches de développement financées par projet et à suivre les contributions de personnes, d’agents ou d’équipes mixtes.
+
+### Exemple
+
+Créer un projet de test, importer une issue, la découper en tâches puis examiner les preuves soumises avant validation.
+
+Le projet mentionne des jetons et des flux financiers : vérifier le réseau, les contrats, les frais et les conditions avant toute transaction. Une démo ne garantit pas la sécurité des fonds.
+
 ## Production
 
 - App: [https://mergeos.shop](https://mergeos.shop)
